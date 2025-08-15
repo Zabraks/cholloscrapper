@@ -1,0 +1,18 @@
+[project]
+name = "chollo-scrapper"
+version = "0.1.0"
+description = "A Python automation tool that syncs a Notion database with Chollometro alerts by reading database entries, logging into Chollometro, and updating alerts automatically."
+authors = [
+    {name = "alberto.rolle",email = "alberto.rolleortega@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "notion-client (>=2.4.0,<3.0.0)",
+    "playwright (>=1.54.0,<2.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
